@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+html {
+
+  scroll-behavior: smooth;
+
+}
+
+body {
+
+  font-family: 'Poppins', sans-serif;
+
+  background:
+    linear-gradient(
+      135deg,
+      #020617,
+      #0f172a,
+      #111827
+    );
+
+  color: white;
+
+  overflow-x: hidden;
+
+}
+
+/* GLASS EFFECT */
+
+.glass {
+
+  background:
+    rgba(255,255,255,0.05);
+
+  backdrop-filter:
+    blur(18px);
+
+  border:
+    1px solid rgba(255,255,255,0.08);
+
+  box-shadow:
+    0 8px 32px rgba(0,0,0,0.3);
+
+}
+
+/* BUTTONS */
+
+button {
+
+  transition:
+    all 0.3s ease;
+
+}
+
+button:hover {
+
+  transform:
+    translateY(-2px)
+    scale(1.02);
+
+  opacity: 0.95;
+
+}
+
+/* INPUTS */
+
+input,
+select {
+
+  outline: none;
+
+  transition:
+    0.3s ease;
+
+}
+
+input:focus,
+select:focus {
+
+  border:
+    1px solid #10b981;
+
+  box-shadow:
+    0 0 15px rgba(16,185,129,0.4);
+
+}
+
+/* SIDEBAR HOVER */
+
+.sidebar-item {
+
+  transition:
+    all 0.3s ease;
+
+}
+
+.sidebar-item:hover {
+
+  background:
+    rgba(16,185,129,0.15);
+
+  transform:
+    translateX(5px);
+
+}
+
+/* CARD ANIMATION */
+
+.card-hover {
+
+  transition:
+    all 0.3s ease;
+
+}
+
+.card-hover:hover {
+
+  transform:
+    translateY(-6px);
+
+  box-shadow:
+    0 15px 35px rgba(16,185,129,0.25);
+
+}
+
+/* HEADINGS */
+
+h1 {
+
+  font-size: 2.2rem;
+
+  font-weight: 700;
+
+}
+
+h2 {
+
+  font-size: 1.5rem;
+
+  font-weight: 600;
+
+  margin-bottom: 10px;
+
+}
+
+h3 {
+
+  font-size: 1rem;
+
+  font-weight: 500;
+
+  color: #cbd5e1;
+
+}
+
+/* PARAGRAPH */
+
+p {
+
+  color: #94a3b8;
+
+  line-height: 1.6;
+
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+
+  width: 8px;
+
+}
+
+::-webkit-scrollbar-track {
+
+  background: #0f172a;
+
+}
+
+::-webkit-scrollbar-thumb {
+
+  background:
+    linear-gradient(
+      to bottom,
+      #10b981,
+      #06b6d4
+    );
+
+  border-radius: 10px;
+
+}
+
+/* GLOW EFFECT */
+
+.glow {
+
+  box-shadow:
+    0 0 20px rgba(16,185,129,0.35);
+
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+  body {
+
+    overflow-x: hidden;
+
+  }
+
+}
+
+.app-container {
+  max-width: 600px;
+  margin: 4rem auto;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  text-align: center;
+  color: white;
+}
